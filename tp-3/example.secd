@@ -1,0 +1,6 @@
+LDF (
+LD ( 0 0 )
+LD ( 0 1 )
+ADD
+RTN )
+STOP
